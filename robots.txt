@@ -1,0 +1,12 @@
+# Muestra privada: fuera de los buscadores, pero con vista previa al compartir el enlace.
+User-agent: facebookexternalhit
+User-agent: Facebot
+User-agent: WhatsApp
+User-agent: TelegramBot
+User-agent: Twitterbot
+User-agent: LinkedInBot
+User-agent: Slackbot
+Allow: /
+
+User-agent: *
+Disallow: /
